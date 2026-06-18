@@ -1,0 +1,60 @@
+# Maven build output and local repository
+/target/
+/.m2/
+
+# IntelliJ IDEA and other IDE metadata
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.classpath
+/.project
+/.settings/
+/.vscode/
+
+# Redundant local libraries (dependencies are declared in pom.xml)
+/src/main/webapp/WEB-INF/lib/
+
+# Bundled local database/runtime software
+/mysql无需安装/
+/.tools/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.properties
+application-local.properties
+application-*.local.properties
+
+# Runtime data
+/logs/
+*.log
+/uploads/
+/tmp/
+/temp/
+*.pid
+
+# Database/runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+*.mv.db
+
+# Test and coverage output
+/coverage/
+/.nyc_output/
+*.exec
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor backup files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
